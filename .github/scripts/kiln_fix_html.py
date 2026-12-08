@@ -21,7 +21,9 @@ BANNER = (
 )
 WIDGET = (
     '<script src="https://context7.com/widget.js" data-library="/dhcgn/bmw-ix3-handbuch" '
-    'data-placeholder="Frage zur Betriebsanleitung …"></script>'
+    'data-placeholder="Frage zur Betriebsanleitung …" '
+    'data-welcome-message="Hallo! Ich beantworte Fragen zur Betriebsanleitung des BMW iX3 – etwa zum Laden, '
+    'zu Assistenzsystemen oder zu Kontrollleuchten. Verbindlich ist die Betriebsanleitung im Fahrzeug."></script>'
 )
 
 changed = 0
