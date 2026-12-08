@@ -2,6 +2,7 @@
 # 1. Block-IDs auf eigener Zeile nach Callouts entfernen – Kiln zeigt sie sonst als Text.
 # 2. ![[Notiz#^id]] durch den Callout selbst ersetzen – Kiln kann Callouts nicht einbetten.
 # 3. Verschachtelte Anker [[N#A#B]] auf [[N#B]] kürzen – Kiln kennt nur eine Ebene.
+# 4. Kapitel.base: Kiln setzt Frontmatter roh in Zellen – teil-Link zu Text, PDF-Spalte raus (PDF nicht im Repo).
 # Aufruf: python3 kiln_prep.py <vault-ordner>
 import pathlib
 import re
@@ -27,6 +28,10 @@ def embed(m):
 for p, t in notes.items():
     t = re.sub(r"!\[\[([^\]#|]+)#\^([A-Za-z0-9-]+)\]\]", embed, t)
     t = re.sub(r"\[\[([^\]|#]*)#(?:[^\]|^#]*#)+([^\]|#^]+)", r"[[\1#\2", t)
+    t = re.sub(r'^teil: "\[\[(.+)\]\]"$', r'teil: "\1"', t, count=1, flags=re.M)
     p.write_text(t, encoding="utf-8")
+
+base = root / "Kapitel.base"
+base.write_text(base.read_text(encoding="utf-8").replace("      - pdf\n", ""), encoding="utf-8")
 
 print(f"kiln_prep: {len(notes)} Notizen, {len(blocks)} Callouts")

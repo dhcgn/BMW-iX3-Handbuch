@@ -2,6 +2,8 @@ filters:
   and:
     - file.hasTag("bmw-ix3/kapitel")
 properties:
+  file.name:
+    displayName: Kapitel
   note.teil:
     displayName: Teil
   note.kapitel:
@@ -20,34 +22,34 @@ views:
   - type: table
     name: Alle Kapitel
     order:
-      - note.kapitel
+      - kapitel
       - file.name
-      - note.teil
-      - note.seite_von
-      - note.seite_bis
-      - note.warnhinweise
-      - note.hinweise
-      - note.pdf
+      - teil
+      - seite_von
+      - seite_bis
+      - warnhinweise
+      - hinweise
+      - pdf
     sort:
-      - property: note.kapitel
+      - property: kapitel
         direction: ASC
   - type: table
     name: Nach Teil
     groupBy:
-      property: note.teil
+      property: teil
       direction: ASC
     order:
-      - note.kapitel
+      - kapitel
       - file.name
-      - note.seite_von
-      - note.warnhinweise
+      - seite_von
+      - warnhinweise
   - type: table
     name: Meiste Warnhinweise
     order:
       - file.name
-      - note.warnhinweise
-      - note.hinweise
-      - note.teil
+      - warnhinweise
+      - hinweise
+      - teil
     sort:
-      - property: note.warnhinweise
+      - property: warnhinweise
         direction: DESC
