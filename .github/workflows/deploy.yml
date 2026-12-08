@@ -38,11 +38,18 @@ jobs:
         run: |
           # Kiln nimmt index.md im Vault-Root als Startseite
           cp "vault/00 Start.md" vault/index.md
+          python3 vault/.github/scripts/kiln_prep.py vault
           ./kiln generate \
             --input ./vault \
             --output ./public \
             --name "BMW iX3 Handbuch" \
             --url "${{ steps.pages.outputs.base_url }}"
+          # Kiln schreibt Anker-Links mit kleingeschriebenem Repo-Pfad – GitHub Pages unterscheidet Groß/klein
+          base="${{ steps.pages.outputs.base_path }}"
+          lower="${base,,}"
+          if [ -n "$base" ] && [ "$base" != "$lower" ]; then
+            grep -rlIZF "$lower" public | xargs -0 -r sed -i "s#${lower}#${base}#g"
+          fi
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
