@@ -38,6 +38,7 @@ jobs:
         run: |
           # Kiln nimmt index.md im Vault-Root als Startseite
           cp "vault/00 Start.md" vault/index.md
+          rm vault/AGENTS.md # Anleitung für KI-Agenten, keine Seite
           python3 vault/.github/scripts/kiln_prep.py vault
           ./kiln generate \
             --input ./vault \
