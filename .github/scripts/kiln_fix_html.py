@@ -4,6 +4,7 @@
 # 3. Hinweis-Banner oben auf jeder Seite – Kiln hat dafür keine Einstellung.
 # 4. Context7-Chat-Widget vor </body> jeder Seite – Kiln hat keine Vorlage für eigene Skripte.
 # 5. Context7 Ask: Verifizierungs-Tag im <head>, versteckter Hinweis für KI-Agenten am Anfang von <body>.
+# 6. Kiln hängt den Repo-Pfad doppelt an absolute URLs (Sitemap, canonical, og:*, JSON-LD) – einmal reicht.
 # Aufruf: python3 kiln_fix_html.py <public-ordner> <base_path, z. B. /BMW-iX3-Handbuch>
 import pathlib
 import re
@@ -43,6 +44,7 @@ for p in root.rglob("*"):
         continue
     text = p.read_text(encoding="utf-8")
     new = text.replace(lower, base) if base and base != lower else text
+    new = new.replace(base + base, base)
     if p.suffix == ".html":
         new = INTERNAL_ANCHOR.sub(lambda m: f'{m.group(1)}#{re.sub(r"[^a-z0-9_-]", "", m.group(2))}"', new)
         new = new.replace(MAIN, MAIN + BANNER, 1)
