@@ -1,0 +1,61 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          path: vault # Kiln liest ./vault und schreibt ./public – so bleibt die Ausgabe außerhalb des Vaults
+
+      - name: Setup Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Setup Kiln
+        # Feste Version + SHA-256 aus checksums.txt von v0.9.5; zum Aktualisieren beides ändern
+        run: |
+          curl -fsSL -o kiln https://github.com/otaleghani/kiln/releases/download/v0.9.5/kiln_linux_amd64
+          echo "141c31a490dfd82452183f60189f7c7f108d359c7d0a8394d929ecf42369a7a5  kiln" | sha256sum --check
+          chmod +x kiln
+
+      - name: Build Site
+        run: |
+          # Kiln nimmt index.md im Vault-Root als Startseite
+          cp "vault/00 Start.md" vault/index.md
+          ./kiln generate \
+            --input ./vault \
+            --output ./public \
+            --name "BMW iX3 Handbuch" \
+            --url "${{ steps.pages.outputs.base_url }}"
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./public
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

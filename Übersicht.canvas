@@ -1,0 +1,584 @@
+{
+	"nodes": [
+		{
+			"id": "start",
+			"type": "file",
+			"file": "00 Start.md",
+			"x": -420,
+			"y": -40,
+			"width": 360,
+			"height": 420
+		},
+		{
+			"id": "g1",
+			"type": "group",
+			"label": "Hinweise",
+			"x": 0,
+			"y": 0,
+			"width": 320,
+			"height": 290,
+			"color": "1"
+		},
+		{
+			"id": "p1",
+			"type": "file",
+			"file": "01 Hinweise/01 Hinweise.md",
+			"x": 20,
+			"y": 20,
+			"width": 280,
+			"height": 50,
+			"color": "1"
+		},
+		{
+			"id": "c1",
+			"type": "file",
+			"file": "01 Hinweise/Hinweise.md",
+			"x": 20,
+			"y": 90,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c2",
+			"type": "file",
+			"file": "01 Hinweise/BMW eDRIVE.md",
+			"x": 20,
+			"y": 160,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c3",
+			"type": "file",
+			"file": "01 Hinweise/Sicherheit des Hochvolt-Systems.md",
+			"x": 20,
+			"y": 230,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "g2",
+			"type": "group",
+			"label": "Kurzanleitung",
+			"x": 360,
+			"y": 0,
+			"width": 320,
+			"height": 290,
+			"color": "2"
+		},
+		{
+			"id": "p2",
+			"type": "file",
+			"file": "02 Kurzanleitung/02 Kurzanleitung.md",
+			"x": 380,
+			"y": 20,
+			"width": 280,
+			"height": 50,
+			"color": "2"
+		},
+		{
+			"id": "c4",
+			"type": "file",
+			"file": "02 Kurzanleitung/Einsteigen.md",
+			"x": 380,
+			"y": 90,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c5",
+			"type": "file",
+			"file": "02 Kurzanleitung/Einstellen und Bedienen.md",
+			"x": 380,
+			"y": 160,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c6",
+			"type": "file",
+			"file": "02 Kurzanleitung/Unterwegs.md",
+			"x": 380,
+			"y": 230,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "g3",
+			"type": "group",
+			"label": "Bedienung",
+			"x": 720,
+			"y": 0,
+			"width": 320,
+			"height": 1410,
+			"color": "3"
+		},
+		{
+			"id": "p3",
+			"type": "file",
+			"file": "03 Bedienung/03 Bedienung.md",
+			"x": 740,
+			"y": 20,
+			"width": 280,
+			"height": 50,
+			"color": "3"
+		},
+		{
+			"id": "c7",
+			"type": "file",
+			"file": "03 Bedienung/Cockpit.md",
+			"x": 740,
+			"y": 90,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c8",
+			"type": "file",
+			"file": "03 Bedienung/Kameras und Sensoren.md",
+			"x": 740,
+			"y": 160,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c9",
+			"type": "file",
+			"file": "03 Bedienung/Betriebszustand.md",
+			"x": 740,
+			"y": 230,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c10",
+			"type": "file",
+			"file": "03 Bedienung/Anzeige- und Bedienkonzept.md",
+			"x": 740,
+			"y": 300,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c11",
+			"type": "file",
+			"file": "03 Bedienung/Software Updates.md",
+			"x": 740,
+			"y": 370,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c12",
+			"type": "file",
+			"file": "03 Bedienung/Persönliche Einstellungen.md",
+			"x": 740,
+			"y": 440,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c13",
+			"type": "file",
+			"file": "03 Bedienung/Öffnen und Schließen.md",
+			"x": 740,
+			"y": 510,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c14",
+			"type": "file",
+			"file": "03 Bedienung/Sitze, Spiegel und Lenkrad.md",
+			"x": 740,
+			"y": 580,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c15",
+			"type": "file",
+			"file": "03 Bedienung/Fahren.md",
+			"x": 740,
+			"y": 650,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c16",
+			"type": "file",
+			"file": "03 Bedienung/Licht und Sicht.md",
+			"x": 740,
+			"y": 720,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c17",
+			"type": "file",
+			"file": "03 Bedienung/Assistenz Fahren.md",
+			"x": 740,
+			"y": 790,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c18",
+			"type": "file",
+			"file": "03 Bedienung/Assistenz Kameraansichten.md",
+			"x": 740,
+			"y": 860,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c19",
+			"type": "file",
+			"file": "03 Bedienung/Assistenz Parken.md",
+			"x": 740,
+			"y": 930,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c20",
+			"type": "file",
+			"file": "03 Bedienung/Fahrkomfort.md",
+			"x": 740,
+			"y": 1000,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c21",
+			"type": "file",
+			"file": "03 Bedienung/Klima.md",
+			"x": 740,
+			"y": 1070,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c22",
+			"type": "file",
+			"file": "03 Bedienung/Innenausstattung.md",
+			"x": 740,
+			"y": 1140,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c23",
+			"type": "file",
+			"file": "03 Bedienung/Ablagen.md",
+			"x": 740,
+			"y": 1210,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c24",
+			"type": "file",
+			"file": "03 Bedienung/Gepäckraum und Transport.md",
+			"x": 740,
+			"y": 1280,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c25",
+			"type": "file",
+			"file": "03 Bedienung/Anhänger und Heckträger.md",
+			"x": 740,
+			"y": 1350,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "g4",
+			"type": "group",
+			"label": "Sicherheit",
+			"x": 1080,
+			"y": 0,
+			"width": 320,
+			"height": 500,
+			"color": "4"
+		},
+		{
+			"id": "p4",
+			"type": "file",
+			"file": "04 Sicherheit/04 Sicherheit.md",
+			"x": 1100,
+			"y": 20,
+			"width": 280,
+			"height": 50,
+			"color": "4"
+		},
+		{
+			"id": "c26",
+			"type": "file",
+			"file": "04 Sicherheit/Kinder sicher befördern.md",
+			"x": 1100,
+			"y": 90,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c27",
+			"type": "file",
+			"file": "04 Sicherheit/Airbagsystem.md",
+			"x": 1100,
+			"y": 160,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c28",
+			"type": "file",
+			"file": "04 Sicherheit/Fahrstabilitätsregelsysteme.md",
+			"x": 1100,
+			"y": 230,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c29",
+			"type": "file",
+			"file": "04 Sicherheit/Aktive Sicherheitssysteme.md",
+			"x": 1100,
+			"y": 300,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c30",
+			"type": "file",
+			"file": "04 Sicherheit/Unfallsicherheit.md",
+			"x": 1100,
+			"y": 370,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c31",
+			"type": "file",
+			"file": "04 Sicherheit/Hilfe im Pannenfall.md",
+			"x": 1100,
+			"y": 440,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "g5",
+			"type": "group",
+			"label": "Mobilität",
+			"x": 1440,
+			"y": 0,
+			"width": 320,
+			"height": 640,
+			"color": "5"
+		},
+		{
+			"id": "p5",
+			"type": "file",
+			"file": "05 Mobilität/05 Mobilität.md",
+			"x": 1460,
+			"y": 20,
+			"width": 280,
+			"height": 50,
+			"color": "5"
+		},
+		{
+			"id": "c32",
+			"type": "file",
+			"file": "05 Mobilität/Fahrzeug aufladen.md",
+			"x": 1460,
+			"y": 90,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c33",
+			"type": "file",
+			"file": "05 Mobilität/Reichweite erhöhen.md",
+			"x": 1460,
+			"y": 160,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c34",
+			"type": "file",
+			"file": "05 Mobilität/Räder und Reifen.md",
+			"x": 1460,
+			"y": 230,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c35",
+			"type": "file",
+			"file": "05 Mobilität/Frontklappe.md",
+			"x": 1460,
+			"y": 300,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c36",
+			"type": "file",
+			"file": "05 Mobilität/Betriebsstoffe.md",
+			"x": 1460,
+			"y": 370,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c37",
+			"type": "file",
+			"file": "05 Mobilität/Wartung.md",
+			"x": 1460,
+			"y": 440,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c38",
+			"type": "file",
+			"file": "05 Mobilität/Auswechseln von Teilen.md",
+			"x": 1460,
+			"y": 510,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c39",
+			"type": "file",
+			"file": "05 Mobilität/Pflege.md",
+			"x": 1460,
+			"y": 580,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "g6",
+			"type": "group",
+			"label": "Nachschlagen",
+			"x": 1800,
+			"y": 0,
+			"width": 320,
+			"height": 360,
+			"color": "6"
+		},
+		{
+			"id": "p6",
+			"type": "file",
+			"file": "06 Nachschlagen/06 Nachschlagen.md",
+			"x": 1820,
+			"y": 20,
+			"width": 280,
+			"height": 50,
+			"color": "6"
+		},
+		{
+			"id": "c40",
+			"type": "file",
+			"file": "06 Nachschlagen/Technische Daten.md",
+			"x": 1820,
+			"y": 90,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c41",
+			"type": "file",
+			"file": "06 Nachschlagen/Sitzplätze für Kinderrückhaltesysteme.md",
+			"x": 1820,
+			"y": 160,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c42",
+			"type": "file",
+			"file": "06 Nachschlagen/Anhang.md",
+			"x": 1820,
+			"y": 230,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "c43",
+			"type": "file",
+			"file": "06 Nachschlagen/Alles von A bis Z.md",
+			"x": 1820,
+			"y": 300,
+			"width": 280,
+			"height": 56
+		},
+		{
+			"id": "warn",
+			"type": "file",
+			"file": "Sammlungen/Warn- und Sicherheitshinweise.md",
+			"x": -420,
+			"y": 420,
+			"width": 360,
+			"height": 80,
+			"color": "1"
+		},
+		{
+			"id": "idx",
+			"type": "file",
+			"file": "06 Nachschlagen/Alles von A bis Z.md",
+			"x": -420,
+			"y": 520,
+			"width": 360,
+			"height": 80,
+			"color": "5"
+		}
+	],
+	"edges": [
+		{
+			"id": "e1",
+			"fromNode": "start",
+			"fromSide": "right",
+			"toNode": "g1",
+			"toSide": "top"
+		},
+		{
+			"id": "e2",
+			"fromNode": "start",
+			"fromSide": "right",
+			"toNode": "g2",
+			"toSide": "top"
+		},
+		{
+			"id": "e3",
+			"fromNode": "start",
+			"fromSide": "right",
+			"toNode": "g3",
+			"toSide": "top"
+		},
+		{
+			"id": "e4",
+			"fromNode": "start",
+			"fromSide": "right",
+			"toNode": "g4",
+			"toSide": "top"
+		},
+		{
+			"id": "e5",
+			"fromNode": "start",
+			"fromSide": "right",
+			"toNode": "g5",
+			"toSide": "top"
+		},
+		{
+			"id": "e6",
+			"fromNode": "start",
+			"fromSide": "right",
+			"toNode": "g6",
+			"toSide": "top"
+		}
+	]
+}
