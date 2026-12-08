@@ -2,6 +2,7 @@
 
 > Hinweis: Dieses Vault ist nur für den privaten Gebrauch gedacht, idealerweise für die persönliche Nutzung in Obsidian oder KI-Agenten.
 > DIES IST KEINE OFFIZIELLE BMW-DOKUMENTATION.
+> Privates Projekt ohne Verbindung zur BMW AG. Ziel ist, die Betriebsanleitung für KI lesbar zu machen.
 
 Die Betriebsanleitung des BMW iX3 (Online-Version, Sach-Nr. 01405B73D18, Stand VI/25) als verlinktes Obsidian-Vault
 

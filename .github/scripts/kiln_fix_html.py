@@ -1,6 +1,7 @@
 # Korrigiert Kilns Ausgabe für GitHub Pages:
 # 1. Kiln schreibt den Repo-Pfad in Anker-Links klein – Pages unterscheidet Groß/klein.
 # 2. Kilns Überschriften-IDs enthalten nur a-z 0-9 _ -, die Link-Anker aber Umlaute und Satzzeichen.
+# 3. Hinweis-Banner oben auf jeder Seite – Kiln hat dafür keine Einstellung.
 # Aufruf: python3 kiln_fix_html.py <public-ordner> <base_path, z. B. /BMW-iX3-Handbuch>
 import pathlib
 import re
@@ -9,6 +10,14 @@ import sys
 root, base = pathlib.Path(sys.argv[1]), sys.argv[2].rstrip("/")
 lower = base.lower()
 INTERNAL_ANCHOR = re.compile(rf'(href="(?:{re.escape(base)}/[^"#]*)?)#([^"]+)"')
+MAIN = 'id="kiln-main">'
+BANNER = (
+    '<div role="note" class="bg-sidebar border-b border-b-sidebar-border text-sm" style="padding:.5rem 1rem">'
+    "<strong>Privates Projekt – keine offizielle BMW-Dokumentation.</strong> "
+    "Steht in keiner Verbindung zur BMW AG. Ziel ist, die Betriebsanleitung des BMW iX3 für KI lesbar zu machen. "
+    "Verbindlich ist die Betriebsanleitung im Fahrzeug. "
+    '<a href="https://github.com/dhcgn/BMW-iX3-Handbuch" class="underline">Quelle auf GitHub</a></div>'
+)
 
 changed = 0
 for p in root.rglob("*"):
@@ -18,6 +27,7 @@ for p in root.rglob("*"):
     new = text.replace(lower, base) if base and base != lower else text
     if p.suffix == ".html":
         new = INTERNAL_ANCHOR.sub(lambda m: f'{m.group(1)}#{re.sub(r"[^a-z0-9_-]", "", m.group(2))}"', new)
+        new = new.replace(MAIN, MAIN + BANNER, 1)
     if new != text:
         p.write_text(new, encoding="utf-8")
         changed += 1
