@@ -2,6 +2,7 @@
 # 1. Kiln schreibt den Repo-Pfad in Anker-Links klein – Pages unterscheidet Groß/klein.
 # 2. Kilns Überschriften-IDs enthalten nur a-z 0-9 _ -, die Link-Anker aber Umlaute und Satzzeichen.
 # 3. Hinweis-Banner oben auf jeder Seite – Kiln hat dafür keine Einstellung.
+# 4. Context7-Chat-Widget vor </body> jeder Seite – Kiln hat keine Vorlage für eigene Skripte.
 # Aufruf: python3 kiln_fix_html.py <public-ordner> <base_path, z. B. /BMW-iX3-Handbuch>
 import pathlib
 import re
@@ -18,6 +19,10 @@ BANNER = (
     "Verbindlich ist die Betriebsanleitung im Fahrzeug. "
     '<a href="https://github.com/dhcgn/BMW-iX3-Handbuch" class="underline">Quelle auf GitHub</a></div>'
 )
+WIDGET = (
+    '<script src="https://context7.com/widget.js" data-library="/dhcgn/bmw-ix3-handbuch" '
+    'data-placeholder="Frage zur Betriebsanleitung …"></script>'
+)
 
 changed = 0
 for p in root.rglob("*"):
@@ -28,6 +33,7 @@ for p in root.rglob("*"):
     if p.suffix == ".html":
         new = INTERNAL_ANCHOR.sub(lambda m: f'{m.group(1)}#{re.sub(r"[^a-z0-9_-]", "", m.group(2))}"', new)
         new = new.replace(MAIN, MAIN + BANNER, 1)
+        new = new.replace("</body>", WIDGET + "</body>", 1)
     if new != text:
         p.write_text(new, encoding="utf-8")
         changed += 1
